@@ -11,13 +11,13 @@
 用普通用户运行。默认显示变更清单，确认后才会用 pacman 安装缺少的依赖，并备份即将覆盖的文件。完成后重新登录 Niri。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yuanjingINT/Orbit-niri/main/bootstrap.sh | bash
+curl -fsSL https://raw.githubusercontent.com/TuxINT/Orbit-niri/main/bootstrap.sh | bash
 ```
 
 也可以先查看源码和安装计划。
 
 ```bash
-git clone https://github.com/yuanjingINT/Orbit-niri.git
+git clone https://github.com/TuxINT/Orbit-niri.git
 cd Orbit-niri
 ./install.sh --dry-run
 ./install.sh

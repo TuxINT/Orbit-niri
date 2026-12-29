@@ -10,7 +10,7 @@ mkdir -p "$tmp/source"
 archive="$tmp/source.tar.gz"
 download() {
     curl -fsSL --proto '=https' --proto-redir '=https' --retry 2 --connect-timeout 12 --max-time 75 \
-        "https://codeload.github.com/yuanjingINT/$1/tar.gz/refs/heads/main" -o "$archive"
+        "https://codeload.github.com/TuxINT/$1/tar.gz/refs/heads/main" -o "$archive"
 }
 # Keep a short transition path for the same repository under its former name.
 download Orbit-niri || download miniri
